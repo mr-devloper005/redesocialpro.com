@@ -307,11 +307,6 @@ export function LogoShowcase() {
                     <Badge variant="secondary" className="text-xs">
                       {logo.category}
                     </Badge>
-                    {logo.publishedAt && (
-                      <span className="text-xs text-slate-500 ml-2">
-                        {new Date(logo.publishedAt).toLocaleDateString()}
-                      </span>
-                    )}
                   </div>
                   <div className="flex items-center gap-4 text-slate-500">
                     <Eye className="h-4 w-4" />
